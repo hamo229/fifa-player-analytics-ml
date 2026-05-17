@@ -1,0 +1,44 @@
+{
+ 
+  "best_hyperparameters": {
+    "RandomForestRegressor": {
+      "model__max_depth": null,
+      "model__min_samples_split": 2,
+      "model__n_estimators": 150
+    },
+    "SVR": {
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": "scale",
+      "model__kernel": "rbf"
+    },
+    "KNeighborsRegressor": {
+      "model__n_neighbors": 10,
+      "model__weights": "distance"
+    },
+    "RandomForestClassifier": {
+      "model__max_depth": null,
+      "model__min_samples_split": 5,
+      "model__n_estimators": 150
+    },
+    "SVC": {
+      "model__C": 1.0,
+      "model__gamma": "scale",
+      "model__kernel": "rbf"
+    },
+    "KNeighborsClassifier": {
+      "model__n_neighbors": 10,
+      "model__weights": "distance"
+    }
+  },
+  "cv_stability": {
+    "regression_rmse_mean": 1.31616529430386,
+    "regression_rmse_std": 0.34458803170584407,
+    "regression_r2_mean": 0.9615966705759973,
+    "regression_r2_std": 0.011980249449605537,
+    "classification_accuracy_mean": 0.8552392379163392,
+    "classification_accuracy_std": 0.004668854224142664,
+    "classification_f1_mean": 0.8532538565029641,
+    "classification_f1_std": 0.004449044067854812
+  }
+}
